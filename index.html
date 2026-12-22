@@ -1,920 +1,947 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b1d35">
-
-<title>Suresh Consultancy & Online Services | PF Consultancy India</title>
-
-<meta name="description" content="Professional independent PF consultancy assistance for UAN activation, PF KYC, PF withdrawal, PF transfer, pension, nominee updates, corrections and PAN card services.">
-<meta name="keywords" content="PF Consultancy, UAN Activation, PF Withdrawal, PF Transfer, PF KYC, Pension Assistance, PAN Card Services, Kakinada">
-<meta name="author" content="Suresh Consultancy & Online Services">
+<meta name="theme-color" content="#102A43">
+<meta name="description" content="Suresh Consultancy & Online Services - Professional PF consultancy and online services across India.">
+<title>Suresh Consultancy & Online Services</title>
 
 <style>
-:root{
- --navy:#0b1d35;
- --navy2:#142f50;
- --gold:#d6b45c;
- --gold2:#f2df9b;
- --white:#fff;
- --light:#f5f7fa;
- --text:#17263a;
- --muted:#687789;
- --green:#159b62;
- --border:#e4e8ed;
- --shadow:0 12px 35px rgba(11,29,53,.08);
+:root {
+  --navy:#102A43;
+  --navy2:#173B60;
+  --gold:#D4AF57;
+  --gold2:#F2DF9B;
+  --teal:#087E8B;
+  --blue:#4776A8;
+  --ink:#172B42;
+  --muted:#64748B;
+  --pale:#F1F5F9;
+  --line:#DCE3EA;
+  --white:#FFFFFF;
+  --green:#168B58;
+  --shadow:0 18px 50px rgba(16,42,67,.11);
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{
- font-family:Arial,Helvetica,sans-serif;
- color:var(--text);
- background:white;
- line-height:1.65;
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
 }
-a{text-decoration:none;color:inherit}
-button,input,textarea,select{font:inherit}
-.container{width:min(1160px,92%);margin:auto}
-.topbar{
- background:var(--navy);
- color:#e7edf5;
- font-size:12px;
- padding:8px 0;
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
 }
-.topbar .container{
- display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
+
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--ink);
+  line-height:1.65;
+  background:#fff;
 }
-header{
- position:sticky;top:0;z-index:1000;
- background:#fff;
- box-shadow:0 4px 22px rgba(0,0,0,.06);
+
+a {
+  text-decoration:none;
+  color:inherit;
 }
-.nav{
- min-height:88px;
- display:flex;align-items:center;justify-content:space-between;gap:25px;
+
+button,input,select,textarea {
+  font:inherit;
 }
-.brand{display:flex;align-items:center;gap:13px;min-width:250px}
-.brand img{width:67px;height:67px;object-fit:contain}
-.brand-name{
- font-family:Georgia,serif;
- font-size:21px;font-weight:bold;color:var(--navy);
- line-height:1.2;
+
+.container {
+  width:min(1160px,calc(100% - 40px));
+  margin:auto;
 }
-.brand-tag{
- font-size:9px;letter-spacing:2px;color:#9b7d32;
- font-weight:bold;margin-top:7px;
+
+.topbar {
+  background:var(--navy);
+  color:#dce5f1;
+  font-size:12px;
 }
-.nav-links{display:flex;align-items:center;gap:25px}
-.nav-links a{font-size:14px;font-weight:700;transition:.2s}
-.nav-links a:hover{color:#a17c24}
-.btn{
- display:inline-flex;align-items:center;justify-content:center;gap:9px;
- background:linear-gradient(120deg,var(--gold2),var(--gold));
- color:var(--navy);
- border:0;border-radius:10px;padding:14px 22px;
- font-weight:bold;cursor:pointer;transition:.25s;
+
+.topbar-inner {
+  min-height:36px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
 }
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px #d6b45c44}
-.btn-outline{
- background:transparent;border:1px solid #ffffff88;color:white
+
+.site-header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(7,26,53,.08);
+  box-shadow:0 8px 28px rgba(16,42,67,.07);
 }
-.menu-btn{
- display:none;background:var(--navy);color:white;
- border:0;border-radius:8px;padding:10px 14px;font-size:20px;
+
+.navbar {
+  min-height:88px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
 }
-.hero{
- background:linear-gradient(125deg,#091a30,#15395d);
- color:white;padding:90px 0 85px;overflow:hidden;
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:13px;
+  min-width:255px;
 }
-.hero-grid{
- display:grid;grid-template-columns:1.15fr .85fr;
- align-items:center;gap:65px;
+
+.brand img {
+  width:58px;
+  height:58px;
+  object-fit:contain;
 }
-.eyebrow{
- color:var(--gold);font-size:11px;font-weight:bold;
- letter-spacing:3px;text-transform:uppercase;margin-bottom:18px;
+
+.brand-name {
+  font-family:Georgia,serif;
+  font-weight:700;
+  font-size:20px;
+  line-height:1.2;
+  color:var(--navy);
 }
-.hero h1{
- font-family:Georgia,serif;
- font-size:clamp(38px,5vw,66px);
- line-height:1.12;margin-bottom:24px;
+
+.brand-tag {
+  font-size:9px;
+  letter-spacing:2px;
+  color:var(--gold);
+  font-weight:700;
+  margin-top:5px;
 }
-.hero h1 span{color:var(--gold2)}
-.hero p{color:#d8e2ed;font-size:16px;max-width:650px}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
-.hero-panel{
- background:linear-gradient(145deg,#ffffff1c,#ffffff0b);
- border:1px solid #ffffff30;border-radius:25px;
- padding:34px;backdrop-filter:blur(8px);
+
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:25px;
+  font-size:13px;
+  font-weight:700;
+  color:#29384c;
 }
-.hero-panel h2{
- font-family:Georgia,serif;color:var(--gold2);
- font-size:27px;margin-bottom:20px;
+
+.nav-links a:hover {
+  color:var(--teal);
 }
-.hero-list{list-style:none}
-.hero-list li{
- padding:12px 0;border-bottom:1px solid #ffffff20;
- color:#eaf0f7;font-size:14px;
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  padding:13px 20px;
+  border-radius:9px;
+  font-size:13px;
+  font-weight:700;
+  transition:.25s;
+  border:1px solid transparent;
+  cursor:pointer;
 }
-.hero-list li:last-child{border:0}
-.hero-list li:before{content:"✓";color:var(--gold);font-weight:bold;margin-right:12px}
-.trust-strip{
- background:#fff;box-shadow:var(--shadow);
- position:relative;margin-top:-1px;
+
+.btn-gold {
+  background:linear-gradient(135deg,var(--gold2),var(--gold));
+  color:#14233a;
+  box-shadow:0 9px 24px rgba(212,175,87,.22);
 }
-.trust-grid{
- display:grid;grid-template-columns:repeat(4,1fr);
- text-align:center;padding:23px 0;gap:15px;
+
+.btn-gold:hover {
+  transform:translateY(-2px);
 }
-.trust-item strong{display:block;color:var(--navy);font-size:14px}
-.trust-item span{font-size:12px;color:var(--muted)}
-.section{padding:90px 0}
-.section-light{background:var(--light)}
-.section-heading{text-align:center;max-width:760px;margin:0 auto 48px}
-.section-heading .eyebrow{margin-bottom:12px}
-.section-heading h2{
- font-family:Georgia,serif;color:var(--navy);
- font-size:clamp(30px,4vw,45px);line-height:1.2;
- margin-bottom:15px;
+
+.btn-outline {
+  border-color:rgba(255,255,255,.42);
+  color:#fff;
+  background:transparent;
 }
-.section-heading p{color:var(--muted)}
-.services-grid{
- display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+
+.btn-outline:hover {
+  background:#fff;
+  color:var(--navy);
 }
-.service-card{
- background:white;border:1px solid var(--border);
- border-radius:18px;padding:17px;
- transition:.28s;box-shadow:0 3px 15px #0b1d3508;
- display:flex;flex-direction:column;
+
+.menu-btn {
+  display:none;
+  background:none;
+  border:0;
+  font-size:27px;
+  color:var(--navy);
+  cursor:pointer;
 }
-.service-card:hover{
- transform:translateY(-6px);box-shadow:var(--shadow);
- border-color:#d7bd77;
+
+/* HERO */
+
+.hero {
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 83% 15%,rgba(8,126,139,.28),transparent 28%),
+    radial-gradient(circle at 12% 95%,rgba(71,118,168,.22),transparent 30%),
+    linear-gradient(120deg,#0B1D35,#102A43 58%,#174b65);
+  color:#fff;
+  padding:105px 0 100px;
 }
-.service-art{
- height:185px;border-radius:13px;
- background:linear-gradient(135deg,#f7f6ef,#eaf0f5);
- display:flex;align-items:center;justify-content:center;
- overflow:hidden;margin-bottom:20px;
+
+.hero:after {
+  content:"";
+  position:absolute;
+  width:440px;
+  height:440px;
+  border:1px solid rgba(234,209,142,.12);
+  border-radius:50%;
+  right:-160px;
+  bottom:-250px;
+  box-shadow:
+    0 0 0 55px rgba(234,209,142,.025),
+    0 0 0 110px rgba(234,209,142,.02);
 }
-.service-art svg{width:90%;height:90%;max-width:260px}
-.service-card h3{font-size:18px;color:var(--navy);margin-bottom:8px}
-.service-card p{font-size:13px;color:var(--muted);flex:1}
-.service-link{
- display:inline-block;color:#967324;font-weight:bold;
- font-size:13px;margin-top:20px;
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:70px;
+  align-items:center;
+  position:relative;
+  z-index:1;
 }
-.service-link:hover{color:var(--navy)}
-.pan-section{
- background:linear-gradient(125deg,#0b1d35,#173b60);
- color:white;border-radius:24px;padding:36px;
- display:grid;grid-template-columns:230px 1fr auto;
- align-items:center;gap:35px;
+
+.eyebrow {
+  display:inline-block;
+  border:1px solid rgba(234,209,142,.55);
+  color:var(--gold2);
+  border-radius:30px;
+  padding:7px 15px;
+  font-size:11px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  margin-bottom:25px;
 }
-.pan-art{
- background:#f7f5eb;border-radius:15px;
- padding:18px;transform:rotate(-2deg);
- box-shadow:0 12px 30px #0003;
+
+.hero h1 {
+  font-family:Georgia,serif;
+  font-size:clamp(42px,5.1vw,66px);
+  line-height:1.08;
+  letter-spacing:-1.5px;
+  margin-bottom:24px;
 }
-.pan-art svg{width:100%;display:block}
-.pan-section h2{
- color:var(--gold2);font-family:Georgia,serif;
- font-size:32px;margin-bottom:12px;
+
+.hero h1 span {
+  color:var(--gold2);
 }
-.pan-section p{color:#e0e8f0;font-size:14px}
-.about-grid{
- display:grid;grid-template-columns:1fr 1fr;
- gap:55px;align-items:center;
+
+.hero p {
+  max-width:650px;
+  color:#dce5f1;
+  font-size:16px;
+  margin-bottom:28px;
 }
-.about-visual{
- min-height:360px;border-radius:22px;
- background:linear-gradient(135deg,#0b1d35,#1c456d);
- padding:40px;color:white;display:flex;
- flex-direction:column;justify-content:center;
+
+.hero-actions {
+  display:flex;
+  gap:13px;
+  flex-wrap:wrap;
 }
-.about-visual h3{
- font-family:Georgia,serif;font-size:31px;color:var(--gold2);
- margin-bottom:18px;
+
+.hero-note {
+  font-size:11px!important;
+  color:#b9c7d8!important;
+  margin:25px 0 0!important;
 }
-.about-copy h2{
- font-family:Georgia,serif;font-size:40px;
- color:var(--navy);line-height:1.2;margin-bottom:20px;
+
+.help-card {
+  background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.055));
+  border:1px solid rgba(8,126,139,.45);
+  border-radius:24px;
+  padding:34px;
+  box-shadow:0 22px 60px rgba(0,0,0,.15);
+  backdrop-filter:blur(12px);
 }
-.about-copy p{color:var(--muted);margin-bottom:15px}
-.check-list{list-style:none;margin-top:20px}
-.check-list li{margin:10px 0;font-size:14px}
-.check-list li:before{content:"✓";color:#169b67;font-weight:bold;margin-right:10px}
-.process-grid{
- display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+
+.help-card h2 {
+  font-family:Georgia,serif;
+  color:var(--gold2);
+  font-size:27px;
+  margin-bottom:20px;
 }
-.process-card{
- background:white;border:1px solid var(--border);
- border-radius:16px;padding:27px 20px;text-align:center;
+
+.help-card ul {
+  list-style:none;
 }
-.process-number{
- width:50px;height:50px;border-radius:50%;
- background:var(--navy);color:var(--gold2);
- display:grid;place-items:center;
- margin:0 auto 17px;font-weight:bold;
+
+.help-card li {
+  padding:12px 0;
+  border-bottom:1px solid rgba(255,255,255,.14);
+  font-size:14px;
 }
-.process-card h3{font-size:16px;margin-bottom:9px}
-.process-card p{font-size:13px;color:var(--muted)}
-.cta{
- background:linear-gradient(125deg,#0b1d35,#183c60);
- color:white;text-align:center;padding:75px 20px;
+
+.help-card li:last-child {
+  border:0;
 }
-.cta h2{
- font-family:Georgia,serif;font-size:clamp(30px,4vw,44px);
- margin-bottom:14px;
+
+/* SECTIONS */
+
+.section {
+  padding:88px 0;
 }
-.cta p{color:#d6e0eb;margin-bottom:27px}
-.faq-list{max-width:850px;margin:auto}
-details{
- background:white;border:1px solid var(--border);
- border-radius:12px;margin-bottom:12px;padding:18px 22px;
+
+.section-soft {
+  background:var(--pale);
 }
-summary{cursor:pointer;font-weight:bold;color:var(--navy)}
-details p{color:var(--muted);font-size:14px;margin-top:13px}
-.contact-grid{
- display:grid;grid-template-columns:.8fr 1.2fr;gap:25px;
- align-items:stretch;
+
+.section-heading {
+  text-align:center;
+  max-width:720px;
+  margin:0 auto 42px;
 }
-.contact-info{
- background:var(--navy);color:white;
- padding:34px;border-radius:20px;
+
+.label {
+  font-size:10px;
+  letter-spacing:3px;
+  color:var(--teal);
+  font-weight:800;
+  text-transform:uppercase;
 }
-.contact-info h2{
- color:var(--gold2);font-family:Georgia,serif;
- font-size:30px;margin-bottom:25px;
+
+.section-heading h2 {
+  font-family:Georgia,serif;
+  color:var(--navy);
+  font-size:clamp(30px,3.5vw,43px);
+  line-height:1.16;
+  margin:10px 0 13px;
 }
-.contact-line{margin:20px 0}
-.contact-line small{
- display:block;color:var(--gold);font-weight:bold;
- letter-spacing:1px;font-size:10px;margin-bottom:5px;
+
+.section-heading p {
+  color:var(--muted);
+  font-size:14px;
 }
-.contact-line p{font-size:14px;overflow-wrap:anywhere}
-.contact-form{
- background:white;border:1px solid var(--border);
- padding:34px;border-radius:20px;box-shadow:var(--shadow);
+
+/* SERVICE CARDS */
+
+.services-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
 }
-.contact-form h2{
- font-family:Georgia,serif;font-size:28px;
- color:var(--navy);margin-bottom:25px;
+
+.service-card {
+  padding:25px;
+  border:1px solid var(--line);
+  border-radius:18px;
+  background:#fff;
+  transition:.25s;
+  min-height:220px;
+  box-shadow:0 6px 22px rgba(16,42,67,.035);
+  position:relative;
+  overflow:hidden;
 }
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.field{display:flex;flex-direction:column;gap:7px}
-.field.full{grid-column:1/-1}
-.field label{font-size:12px;font-weight:bold}
-.field input,.field select,.field textarea{
- border:1px solid #dce2e8;border-radius:9px;
- padding:13px;background:#fff;outline:none;width:100%;
+
+.service-card:before {
+  content:"";
+  position:absolute;
+  left:0;
+  top:0;
+  width:3px;
+  height:0;
+  background:var(--teal);
+  transition:.25s;
 }
-.field input:focus,.field select:focus,.field textarea:focus{
- border-color:var(--gold);
- box-shadow:0 0 0 3px #d6b45c22;
+
+.service-card:hover {
+  transform:translateY(-5px);
+  border-color:#b8dadd;
+  box-shadow:var(--shadow);
 }
-.field textarea{min-height:110px;resize:vertical}
-.form-note{font-size:11px;color:var(--muted);margin-top:13px}
-footer{background:#07162a;color:#d5dfeb;padding:55px 0 20px}
-.footer-grid{
- display:grid;grid-template-columns:1.5fr .8fr 1fr;
- gap:45px;margin-bottom:35px;
+
+.service-card:hover:before {
+  height:100%;
 }
-footer h3{font-family:Georgia,serif;color:white;font-size:21px;margin-bottom:15px}
-footer h4{color:var(--gold2);margin-bottom:15px}
-footer p,footer a{font-size:13px;color:#b8c7d8}
-footer a{display:block;margin:9px 0}
-footer a:hover{color:var(--gold2)}
-.footer-bottom{
- border-top:1px solid #ffffff20;padding-top:20px;
- text-align:center;font-size:12px;color:#aebdce;
+
+.service-icon {
+  width:42px;
+  height:42px;
+  border-radius:14px;
+  background:linear-gradient(145deg,#e5f4f5,#eef4fa);
+  color:var(--teal);
+  display:grid;
+  place-items:center;
+  font-size:20px;
+  margin-bottom:17px;
 }
-.whatsapp-float{
- position:fixed;right:22px;bottom:22px;z-index:999;
- display:flex;align-items:center;gap:9px;
- background:#159b62;color:white;
- border-radius:50px;padding:13px 19px;
- box-shadow:0 7px 25px #0003;font-weight:bold;font-size:14px;
- transition:.2s;
+
+.service-card h3 {
+  font-size:16px;
+  color:var(--navy);
+  margin-bottom:8px;
 }
-.whatsapp-float:hover{transform:translateY(-3px);background:#0c8652}
-.whatsapp-float svg{width:23px;height:23px;fill:white}
-.disclaimer{
- font-size:11px;color:#aebdce;margin-top:13px;
+
+.service-card p {
+  font-size:12px;
+  color:var(--muted);
+  line-height:1.7;
+  margin-bottom:15px;
 }
-@media(max-width:900px){
- .nav-links{
-  display:none;position:absolute;top:88px;left:0;right:0;
-  background:white;padding:20px 5%;flex-direction:column;
-  align-items:stretch;gap:16px;box-shadow:var(--shadow);
- }
- .nav-links.open{display:flex}
- .menu-btn{display:block}
- .hero-grid,.about-grid{grid-template-columns:1fr}
- .hero{padding:65px 0}
- .hero-panel{max-width:600px}
- .services-grid{grid-template-columns:repeat(2,1fr)}
- .pan-section{grid-template-columns:170px 1fr}
- .pan-section .btn{grid-column:1/-1;justify-self:start}
- .process-grid{grid-template-columns:repeat(2,1fr)}
- .contact-grid{grid-template-columns:1fr}
+
+.text-link {
+  font-size:12px;
+  font-weight:800;
+  color:var(--teal);
 }
-@media(max-width:600px){
- .topbar .container{justify-content:center;text-align:center}
- .brand{min-width:0;gap:8px}
- .brand img{width:52px;height:52px}
- .brand-name{font-size:16px}
- .brand-tag{font-size:7px;letter-spacing:1px}
- .nav{min-height:72px}
- .nav-links{top:72px}
- .hero{padding:52px 0}
- .hero h1{font-size:39px}
- .hero-panel{padding:23px}
- .trust-grid{grid-template-columns:repeat(2,1fr)}
- .section{padding:65px 0}
- .services-grid{grid-template-columns:1fr}
- .service-art{height:190px}
- .pan-section{grid-template-columns:1fr;padding:25px}
- .pan-art{max-width:230px}
- .pan-section h2{font-size:28px}
- .process-grid{grid-template-columns:1fr 1fr}
- .process-card{padding:20px 12px}
- .about-visual{min-height:280px;padding:27px}
- .about-copy h2{font-size:33px}
- .form-grid{grid-template-columns:1fr}
- .field.full{grid-column:auto}
- .contact-form,.contact-info{padding:24px}
- .footer-grid{grid-template-columns:1fr;gap:25px}
- .whatsapp-float{right:14px;bottom:14px;padding:11px 15px}
+
+/* ABOUT */
+
+.about-grid {
+  display:grid;
+  grid-template-columns:.9fr 1.1fr;
+  gap:65px;
+  align-items:center;
+}
+
+.about-panel {
+  background:linear-gradient(145deg,#102A43,#174763);
+  border:1px solid rgba(8,126,139,.2);
+  padding:42px;
+  border-radius:22px;
+  color:#fff;
+  box-shadow:var(--shadow);
+  position:relative;
+  overflow:hidden;
+}
+
+.about-panel:after {
+  content:"S";
+  position:absolute;
+  right:10px;
+  bottom:-95px;
+  font:240px Georgia,serif;
+  color:rgba(255,255,255,.035);
+}
+
+.about-panel h3 {
+  font:bold 30px/1.2 Georgia,serif;
+  color:var(--gold2);
+  margin-bottom:18px;
+  position:relative;
+  z-index:1;
+}
+
+.about-panel p {
+  font-size:13px;
+  color:#dce5f1;
+  position:relative;
+  z-index:1;
+}
+
+.about-copy h2 {
+  font:bold 39px/1.12 Georgia,serif;
+  color:var(--navy);
+  margin:10px 0 18px;
+}
+
+.about-copy p {
+  font-size:14px;
+  color:var(--muted);
+  margin-bottom:15px;
+}
+
+.check-list {
+  list-style:none;
+  margin-top:18px;
+}
+
+.check-list li {
+  font-size:13px;
+  margin:9px 0;
+  color:#34465c;
+}
+
+.check-list li:before {
+  content:"✓";
+  color:var(--green);
+  font-weight:bold;
+  margin-right:10px;
+}
+
+/* PROCESS */
+
+.steps-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+}
+
+.step {
+  border:1px solid var(--line);
+  border-radius:15px;
+  padding:25px 18px;
+  text-align:center;
+  background:#fff;
+}
+
+.step-no {
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:var(--navy);
+  color:var(--gold2);
+  font-weight:800;
+  margin:0 auto 15px;
+  font-size:12px;
+}
+
+.step h3 {
+  font-size:14px;
+  color:var(--navy);
+  margin-bottom:8px;
+}
+
+.step p {
+  font-size:11px;
+  color:var(--muted);
+}
+
+/* CTA */
+
+.cta-band {
+  background:
+    radial-gradient(circle at 80% 0,rgba(8,126,139,.25),transparent 30%),
+    linear-gradient(120deg,#0B1D35,#173B60);
+  padding:60px 20px;
+  text-align:center;
+  color:#fff;
+}
+
+.cta-band h2 {
+  font:bold 34px Georgia,serif;
+  margin-bottom:10px;
+}
+
+.cta-band p {
+  font-size:13px;
+  color:#dce5f1;
+  margin-bottom:22px;
+}
+
+/* FAQ */
+
+.faq-list {
+  max-width:850px;
+  margin:auto;
+}
+
+.faq-list details {
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:10px;
+  margin:10px 0;
+  padding:17px 20px;
+}
+
+.faq-list summary {
+  font-size:13px;
+  font-weight:700;
+  color:var(--navy);
+  cursor:pointer;
+}
+
+.faq-list details p {
+  font-size:12px;
+  color:var(--muted);
+  padding-top:12px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:25px;
+  align-items:stretch;
+}
+
+.contact-card {
+  background:linear-gradient(145deg,#102A43,#174763);
+  border-radius:18px;
+  padding:34px;
+  color:#fff;
+}
+
+.contact-card h3 {
+  font:bold 27px Georgia,serif;
+  color:var(--gold2);
+  margin-bottom:20px;
+}
+
+.contact-item {
+  margin:15px 0;
+}
+
+.contact-item strong {
+  display:block;
+  color:var(--gold2);
+  font-size:11px;
+  margin-bottom:3px;
+}
+
+.contact-item span {
+  font-size:13px;
+  color:#e0e8f2;
+}
+
+.form-card {
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:32px;
+  background:#fff;
+}
+
+.form-card h3 {
+  font:bold 25px Georgia,serif;
+  color:var(--navy);
+  margin-bottom:20px;
+}
+
+.form-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+}
+
+.field {
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+.field.full {
+  grid-column:1/-1;
+}
+
+.field label {
+  font-size:11px;
+  font-weight:700;
+  color:#34465c;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width:100%;
+  padding:12px 13px;
+  border:1px solid #dce3eb;
+  border-radius:7px;
+  outline:none;
+  font-size:12px;
+  background:#fff;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color:var(--teal);
+  box-shadow:0 0 0 3px rgba(8,126,139,.11);
+}
+
+.field textarea {
+  min-height:105px;
+  resize:vertical;
+}
+
+.form-note {
+  font-size:10px;
+  color:var(--muted);
+  margin-top:10px;
+}
+
+/* FOOTER */
+
+.footer {
+  background:#06152c;
+  color:#c5d0de;
+  padding:55px 0 20px;
+}
+
+.footer-grid {
+  display:grid;
+  grid-template-columns:1.2fr .8fr 1fr;
+  gap:40px;
+  margin-bottom:35px;
+}
+
+.footer h3 {
+  font:bold 21px Georgia,serif;
+  color:#fff;
+  margin-bottom:14px;
+}
+
+.footer h4 {
+  font-size:13px;
+  color:var(--gold2);
+  margin-bottom:12px;
+}
+
+.footer p,
+.footer a {
+  font-size:11px;
+  color:#b9c6d6;
+}
+
+.footer-links {
+  display:grid;
+  gap:8px;
+}
+
+.disclaimer {
+  border:1px solid rgba(255,255,255,.12);
+  padding:15px;
+  border-radius:8px;
+  font-size:10px;
+  color:#aebdd0;
+  margin-bottom:20px;
+}
+
+.footer-bottom {
+  text-align:center;
+  border-top:1px solid rgba(255,255,255,.1);
+  padding-top:18px;
+  font-size:10px;
+  color:#aebdd0;
+}
+
+.whatsapp-float {
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  z-index:90;
+  background:#168B58;
+  color:#fff;
+  padding:13px 20px;
+  border-radius:40px;
+  font-size:12px;
+  font-weight:800;
+  box-shadow:0 8px 25px rgba(0,0,0,.2);
+}
+
+.whatsapp-float:hover {
+  transform:translateY(-3px);
+}
+
+/* POPUP */
+
+.consult-backdrop {
+  position:fixed;
+  inset:0;
+  z-index:300;
+  background:rgba(5,17,30,.72);
+  backdrop-filter:blur(5px);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:16px;
+}
+
+.consult-backdrop.open {
+  display:flex;
+  animation:consultFade .2s ease;
+}
+
+.consult-modal {
+  position:relative;
+  width:min(560px,100%);
+  max-height:90vh;
+  overflow:auto;
+  background:#fff;
+  border-radius:20px;
+  padding:30px;
+  box-shadow:0 28px 90px rgba(0,0,0,.3);
+  animation:consultRise .25s ease;
+}
+
+.consult-close {
+  position:absolute;
+  right:14px;
+  top:14px;
+  width:35px;
+  height:35px;
+  border:0;
+  border-radius:50%;
+  background:#edf2f6;
+  color:var(--navy);
+  font-size:23px;
+  line-height:1;
+  cursor:pointer;
+}
+
+.consult-kicker {
+  display:inline-block;
+  background:#e8f5f5;
+  color:var(--teal);
+  font-size:10px;
+  font-weight:800;
+  padding:6px 11px;
+  border-radius:30px;
+  margin-bottom:12px;
+  letter-spacing:.7px;
+}
+
+.consult-modal h2 {
+  font:700 27px/1.2 Georgia,serif;
+  color:var(--navy);
+  margin-bottom:7px;
+}
+
+.consult-modal>p {
+  font-size:12px;
+  color:var(--muted);
+  margin-bottom:20px;
+}
+
+.consult-form {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.consult-field {
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+.consult-field.full {
+  grid-column:1/-1;
+}
+
+.consult-field label {
+  font-size:11px;
+  font-weight:700;
+  color:#34465c;
+}
+
+.consult-field input,
+.consult-field select,
+.consult-field textarea {
+  width:100%;
+  padding:12px 13px;
+  border:1px solid #dce3eb;
+  border-radius:8px;
+  outline:none;
+  font-size:12px;
+  background:#fff;
+  color:var(--ink);
+}
+
+.consult-field input:focus,
+.consult-field select:focus,
+.consult-field textarea:focus {
+  border-color:var(--teal);
+  box-shadow:0 0 0 3px rgba(8,126,139,.1);
+}
+
+.consult-field textarea {
+  min-height:78px;
+  resize:vertical;
+}
+
+.consult-submit {
+  width:100%;
+  margin-top:15px;
+  background:var(--teal);
+  color:#fff;
+  border:0;
+  border-radius:9px;
+  padding:13px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.consult-privacy {
+  font-size:10px!important;
+  text-align:center;
+  margin:10px 0 0!important;
+  color:var(--muted)!important;
+}
+
+@keyframes consultFade {
+  from {opacity:0}
+  to {opacity:1}
+}
+
+@keyframes consultRise {
+  from {opacity:0;transform:translateY(12px)}
+  to {opacity:1;transform:translateY(0)}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+  .nav-links {gap:14px}
+  .hero-grid {gap:35px}
+  .hero h1 {font-size:50px}
+  .about-grid {gap:35px}
+  .services-grid {grid-template-columns:repeat(2,1fr)}
+}
+
+@media(max-width:700px) {
+  .container {width:min(100% - 30px,560px)}
+  .topbar-inner {font-size:10px;min-height:32px}
+  .navbar {min-height:72px}
+  .brand {min-width:0}
+  .brand img {width:47px;height:47px}
+  .brand-name {font-size:15px}
+  .brand-tag {font-size:7px;letter-spacing:1.3px}
+  .menu-btn {display:block}
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:72px;
+    left:0;
+    right:0;
+    background:#fff;
+    padding:18px 25px 22px;
+    box-shadow:0 14px 25px rgba(7,26,53,.12);
+    flex-direction:column;
+    align-items:stretch;
+    gap:13px;
+  }
+  .nav-links.open {display:flex}
+  .nav-links a {padding:5px}
+  .nav-cta {display:none}
+  .hero {padding:68px 0 65px}
+  .hero-grid {grid-template-columns:1fr;gap:35px}
+  .hero h1 {font-size:42px}
+  .hero p {font-size:14px}
+  .section {padding:65px 0}
+  .services-grid {grid-template-columns:1fr}
+  .about-grid {grid-template-columns:1fr;gap:30px}
+  .steps-grid {grid-template-columns:1fr 1fr}
+  .contact-grid {grid-template-columns:1fr}
+  .form-grid {grid-template-columns:1fr}
+  .field.full {grid-column:auto}
+  .footer-grid {grid-template-columns:1fr;gap:25px}
+  .consult-modal {padding:25px 19px}
+  .consult-modal h2 {font-size:24px}
+  .consult-form {grid-template-columns:1fr}
+  .consult-field.full {grid-column:auto}
+}
+
+@media(max-width:390px) {
+  .hero h1 {font-size:37px}
+  .steps-grid {grid-template-columns:1fr 1fr}
+  .brand-name {font-size:13px}
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html {scroll-behavior:auto}
+  *,*:before,*:after {transition:none!important}
 }
 </style>
 </head>
 
 <body>
-
-<div class="topbar">
- <div class="container">
-  <span>Professional PF Consultancy Assistance</span>
-  <span>Serving Customers Across India</span>
- </div>
-</div>
-
-<header>
- <div class="container nav">
-  <a href="#home" class="brand">
-   <img src="logo.png.png" alt="Suresh Consultancy Logo">
-   <div>
-    <div class="brand-name">SURESH CONSULTANCY</div>
-    <div class="brand-tag">PROFESSIONAL • RELIABLE • TRUSTED</div>
-   </div>
-  </a>
-
-  <nav class="nav-links" id="navLinks">
-   <a href="#home">Home</a>
-   <a href="#services">Services</a>
-   <a href="#about">About Us</a>
-   <a href="#process">Process</a>
-   <a href="#faqs">FAQs</a>
-   <a href="#contact">Contact</a>
-   <a href="#contact" class="btn">Enquire Now</a>
-  </nav>
-  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
- </div>
-</header>
-
-<main>
-
-<section class="hero" id="home">
- <div class="container hero-grid">
-  <div>
-   <div class="eyebrow">Your Trusted Consultancy Partner</div>
-   <h1>Professional Support for Your <span>PF Services</span></h1>
-   <p>
-    Independent consultancy assistance for PF withdrawal, PF transfer,
-    UAN, KYC updates, profile corrections, pension and other online
-    service requirements. Clear guidance with customer-focused support.
-   </p>
-   <div class="hero-actions">
-    <a class="btn" href="https://wa.me/919966044469" target="_blank" rel="noopener">WhatsApp Enquiry ↗</a>
-    <a class="btn btn-outline" href="#services">Explore Services ↓</a>
-   </div>
-  </div>
-
-  <div class="hero-panel">
-   <h2>How We Can Help</h2>
-   <ul class="hero-list">
-    <li>PF Withdrawal Assistance</li>
-    <li>PF Transfer Guidance</li>
-    <li>UAN & KYC Assistance</li>
-    <li>Profile Correction Support</li>
-    <li>Pension & Nominee Assistance</li>
-    <li>PAN Card Services</li>
-   </ul>
-  </div>
- </div>
-</section>
-
-<div class="trust-strip">
- <div class="container trust-grid">
-  <div class="trust-item"><strong>Customer Focused</strong><span>Clear communication</span></div>
-  <div class="trust-item"><strong>Online Assistance</strong><span>Convenient support</span></div>
-  <div class="trust-item"><strong>Documentation</strong><span>Guidance and review</span></div>
-  <div class="trust-item"><strong>WhatsApp Support</strong><span>Easy enquiries</span></div>
- </div>
-</div>
-
-<section class="section" id="services">
- <div class="container">
-  <div class="section-heading">
-   <div class="eyebrow">Our Services</div>
-   <h2>Professional Assistance for Your Requirements</h2>
-   <p>Choose a service to send a direct enquiry through WhatsApp.</p>
-  </div>
-
-  <div class="services-grid">
-
-   <!-- UAN -->
-   <article class="service-card">
-    <div class="service-art">
-     <svg viewBox="0 0 260 160" role="img" aria-label="UAN identity activation illustration">
-      <rect x="77" y="15" width="105" height="130" rx="15" fill="#fff" stroke="#153858" stroke-width="4"/>
-      <circle cx="130" cy="57" r="20" fill="#d6b45c"/>
-      <path d="M96 112 Q130 72 164 112" fill="#d6b45c"/>
-      <circle cx="178" cy="119" r="25" fill="#0b1d35"/>
-      <path d="M166 119 l9 9 17 -20" fill="none" stroke="#f2df9b" stroke-width="6" stroke-linecap="round"/>
-     </svg>
-    </div>
-    <h3>UAN Activation</h3>
-    <p>Guidance and assistance with UAN activation and related account requirements.</p>
-    <a class="service-link" href="https://wa.me/919966044469?text=I%20need%20assistance%20with%20UAN%20Activation" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
-   </article>
-
-   <!-- KYC -->
-   <article class="service-card">
-    <div class="service-art">
-     <svg viewBox="0 0 260 160" role="img" aria-label="KYC document verification illustration">
-      <rect x="78" y="16" width="103" height="126" rx="10" fill="white" stroke="#153858" stroke-width="4"/>
-      <path d="M98 47 H157 M98 66 H150 M98 85 H140" stroke="#d6b45c" stroke-width="7" stroke-linecap="round"/>
-      <circle cx="171" cy="111" r="31" fill="#f2df9b" stroke="#153858" stroke-width="4"/>
-      <path d="M155 111 l11 11 22 -26" fill="none" stroke="#153858" stroke-width="6" stroke-linecap="round"/>
-     </svg>
-    </div>
-    <h3>PF KYC Update</h3>
-    <p>Assistance with Aadhaar, PAN and bank KYC update requirements.</p>
-    <a class="service-link" href="https://wa.me/919966044469?text=I%20need%20assistance%20with%20PF%20KYC%20Update" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
-   </article>
-
-   <!-- NAME -->
-   <article class="service-card">
-    <div class="service-art">
-     <svg viewBox="0 0 260 160" role="img" aria-label="Name correction document illustration">
-      <rect x="70" y="15" width="115" height="130" rx="12" fill="white" stroke="#153858" stroke-width="4"/>
-      <path d="M91 43 H160 M91 60 H151 M91 77 H137" stroke="#b9c6d2" stroke-width="7" stroke-linecap="round"/>
-      <path d="M142 110 L190 61 L207 78 L159 126 L137 132 Z" fill="#d6b45c" stroke="#153858" stroke-width="3"/>
-     </svg>
-    </div>
-    <h3>PF Name Correction</h3>
-    <p>Guidance for eligible name correction requests and supporting documentation.</p>
-    <a class="service-link" href="https://wa.me/919966044469?text=I%20need%20assistance%20with%20PF%20Name%20Correction" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
-   </article>
-
-   <!-- DOB -->
-   <article class="service-card">
-    <div class="service-art">
-     <svg viewBox="0 0 260 160" role="img" aria-label="Date of birth calendar correction illustration">
-      <rect x="65" y="30" width="130" height="105" rx="12" fill="white" stroke="#153858" stroke-width="4"/>
-      <path d="M65 58 H195" stroke="#d6b45c" stroke-width="12"/>
-      <path d="M93 17 V43 M166 17 V43" stroke="#153858" stroke-width="7" stroke-linecap="round"/>
-      <g fill="#153858"><rect x="88" y="76" width="13" height="13" rx="2"/><rect x="119" y="76" width="13" height="13" rx="2"/><rect x="150" y="76" width="13" height="13" rx="2"/></g>
-      <circle cx="171" cy="112" r="23" fill="#f2df9b" stroke="#153858" stroke-width="3"/>
-      <path d="M160 112 l8 8 15 -18" fill="none" stroke="#153858" stroke-width="4"/>
-     </svg>
-    </div>
-    <h3>Date of Birth Correction</h3>
-    <p>Assistance with eligible date of birth correction requirements.</p>
-    <a class="service-link" href="https://wa.me/919966044469?text=I%20need%20assistance%20with%20DOB%20Correction" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
-   </article>
-
-   <!-- FATHER HUSBAND -->
-   <article class="service-card">
-    <div class="service-art">
-     <svg viewBox="0 0 260 160" role="img" aria-label="Family details update illustration">
-      <circle cx="95" cy="54" r="20" fill="#d6b45c"/>
-      <circle cx="163" cy="54" r="20" fill="#b9cbd9"/>
-      <path d="M57 117 Q60 79 95 79 Q130 79 133 117 Z" fill="#153858"/>
-      <path d="M125 117 Q128 79 163 79 Q198 79 201 117 Z" fill="#d6b45c"/>
-      <rect x="103" y="103" width="54" height="32" rx="6" fill="white" stroke="#153858" stroke-width="3"/>
-      <path d="M114 114 H146 M114 123 H139" stroke="#153858" stroke-width="3"/>
-     </svg>
-    </div>
-    <h3>Father / Husband Name Update</h3>
-    <p>Guidance for eligible father name or husband name correction requests.</p>
-    <a class="service-link" href="https://wa.me/919966044469?text=I%20need%20assistance%20with%20Father%20or%20Husband%20Name%20Update" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
-   </article>
-
-   <!-- NOMINEE -->
-   <article class="service-card">
-    <div class="service-art">
-     <svg viewBox="0 0 260 160" role="img" aria-label="Nominee details illustration">
-      <rect x="75" y="13" width="110" height="134" rx="13" fill="white" stroke="#153858" stroke-width="4"/>
-      <circle cx="130" cy="53" r="20" fill="#d6b45c"/>
-      <path d="M95 112 Q130 72 165 112" fill="#153858"/>
-      <path d="M130 86 C110 70 99 91 130 112 C161 91 150 70 130 86" fill="#f2df9b" stroke="#153858" stroke-width="3"/>
-     </svg>
-    </div>
-    <h3>Nominee Update</h3>
-    <p>Assistance with PF e-Nomination and nominee detail update requirements.</p>
-    <a class="service-link" href="https://wa.me/919966044469?text=I%20need%20assistance%20with%20PF%20Nominee%20Update" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
-   </article>
-
-   <!-- ADVANCE -->
-   <article class="service-card">
-    <div class="service-art">
-     <svg viewBox="0 0 260 160" role="img" aria-label="PF advance withdrawal money illustration">
-      <rect x="54" y="47" width="151" height="82" rx="13" fill="#153858"/>
-      <rect x="68" y="59" width="123" height="57" rx="8" fill="white"/>
-      <circle cx="130" cy="88" r="22" fill="#f2df9b" stroke="#153858" stroke-width="3"/>
-      <path d="M130 73 V103 M119 81 H138 M119 94 H138" stroke="#153858" stroke-width="3" stroke-linecap="round"/>
-      <path d="M181 31 L181 58 M171 48 L181 58 L191 48" fill="none" stroke="#d6b45c" stroke-width="5"/>
-     </svg>
-    </div>
-    <h3>PF Advance Withdrawal</h3>
-    <p>Guidance and documentation assistance for eligible PF advance claims.</p>
-    <a class="service-link" href="https://wa.me/919966044469?text=I%20need%20assistance%20with%20PF%20Advance%20Withdrawal" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
-   </article>
-
-   <!-- FINAL -->
-   <article class="service-card">
-    <div class="service-art">
-     <svg viewBox="0 0 260 160" role="img" aria-label="PF final settlement document illustration">
-      <rect x="76" y="13" width="108" height="133" rx="11" fill="white" stroke="#153858" stroke-width="4"/>
-      <path d="M96 42 H163 M96 61 H155 M96 80 H143" stroke="#d6b45c" stroke-width="7" stroke-linecap="round"/>
-      <circle cx="169" cy="111" r="28" fill="#153858"/>
-      <path d="M155 111 l10 10 19 -23" fill="none" stroke="#f2df9b" stroke-width="5"/>
-     </svg>
-    </div>
-    <h3>PF Final Settlement</h3>
-    <p>Assistance with eligible PF final settlement requirements and documentation.</p>
-    <a class="service-link" href="https://wa.me/919966044469?text=I%20need%20assistance%20with%20PF%20Final%20Settlement" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
-   </article>
-
-   <!-- TRANSFER -->
-   <article class="service-card">
-    <div class="service-art">
-     <svg viewBox="0 0 260 160" role="img" aria-label="PF transfer between employers illustration">
-      <rect x="43" y="49" width="63" height="69" rx="8" fill="#153858"/>
-      <rect x="154" y="49" width="63" height="69" rx="8" fill="#d6b45c" stroke="#153858" stroke-width="2"/>
-      <path d="M107 84 H153 M141 72 L153 84 L141 96" fill="none" stroke="#153858" stroke-width="6" stroke-linecap="round"/>
-      <path d="M59 68 H89 M59 82 H89 M170 68 H200 M170 82 H200" stroke="white" stroke-width="4"/>
-      <path d="M65 39 V49 M85 39 V49 M176 39 V49 M196 39 V49" stroke="#153858" stroke-width="5"/>
-     </svg>
-    </div>
-    <h3>PF Transfer</h3>
-    <p>Guidance for transferring PF from a previous employer account to the current account.</p>
-    <a class="service-link" href="https://wa.me/919966044469?text=I%20need%20assistance%20with%20PF%20Transfer" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
-   </article>
-
-   <!-- PENSION -->
-   <article class="service-card">
-    <div class="service-art">
-     <svg viewBox="0 0 260 160" role="img" aria-label="Pension application illustration">
-      <circle cx="130" cy="80" r="53" fill="#f2df9b" stroke="#153858" stroke-width="4"/>
-      <circle cx="130" cy="80" r="40" fill="white"/>
-      <path d="M99 97 H161 M106 84 H154 M115 71 H145" stroke="#153858" stroke-width="6" stroke-linecap="round"/>
-      <path d="M130 31 V49" stroke="#d6b45c" stroke-width="6"/>
-     </svg>
-    </div>
-    <h3>Pension Services</h3>
-    <p>Assistance with eligible pension-related application and withdrawal requirements.</p>
-    <a class="service-link" href="https://wa.me/919966044469?text=I%20need%20assistance%20with%20PF%20Pension%20Services" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
-   </article>
-
-   <!-- DEATH CLAIM -->
-   <article class="service-card">
-    <div class="service-art">
-     <svg viewBox="0 0 260 160" role="img" aria-label="Family death claim documentation illustration">
-      <rect x="74" y="14" width="112" height="132" rx="12" fill="white" stroke="#153858" stroke-width="4"/>
-      <path d="M96 43 H163 M96 61 H157 M96 79 H140" stroke="#b9c6d2" stroke-width="6" stroke-linecap="round"/>
-      <circle cx="154" cy="112" r="23" fill="#f2df9b" stroke="#153858" stroke-width="3"/>
-      <path d="M143 112 H165 M154 101 V123" stroke="#153858" stroke-width="4"/>
-     </svg>
-    </div>
-    <h3>PF Death Claim Assistance</h3>
-    <p>Documentation guidance for eligible family and nominee claim requirements.</p>
-    <a class="service-link" href="https://wa.me/919966044469?text=I%20need%20assistance%20with%20PF%20Death%20Claim" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
-   </article>
-
-   <!-- JOINT -->
-   <article class="service-card">
-    <div class="service-art">
-     <svg viewBox="0 0 260 160" role="img" aria-label="Joint declaration verification illustration">
-      <rect x="67" y="14" width="125" height="132" rx="10" fill="white" stroke="#153858" stroke-width="4"/>
-      <path d="M89 42 H169 M89 61 H157 M89 80 H145" stroke="#b9c6d2" stroke-width="6" stroke-linecap="round"/>
-      <path d="M91 113 Q109 94 128 111 Q145 92 166 108" fill="none" stroke="#153858" stroke-width="3"/>
-      <path d="M145 117 l9 9 21 -24" fill="none" stroke="#d6b45c" stroke-width="6" stroke-linecap="round"/>
-     </svg>
-    </div>
-    <h3>Joint Declaration</h3>
-    <p>Guidance for eligible joint declaration and PF profile correction requirements.</p>
-    <a class="service-link" href="https://wa.me/919966044469?text=I%20need%20assistance%20with%20Joint%20Declaration" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
-   </article>
-
-  </div>
- </div>
-</section>
-
-<section class="section section-light">
- <div class="container">
-  <div class="pan-section">
-   <div class="pan-art">
-    <svg viewBox="0 0 240 145" role="img" aria-label="Illustrative PAN card">
-     <rect x="4" y="4" width="232" height="137" rx="12" fill="#fff" stroke="#d6b45c" stroke-width="4"/>
-     <text x="16" y="23" font-size="9" fill="#687789">INCOME TAX DEPARTMENT</text>
-     <text x="16" y="43" font-size="17" font-weight="bold" fill="#0b1d35">PAN CARD</text>
-     <text x="16" y="56" font-size="6" fill="#687789">PERMANENT ACCOUNT NUMBER</text>
-     <rect x="16" y="69" width="56" height="57" rx="5" fill="#e9eef3"/>
-     <circle cx="44" cy="87" r="10" fill="#d6b45c"/>
-     <path d="M25 119 Q44 94 63 119" fill="#153858"/>
-     <text x="83" y="82" font-size="8" fill="#687789">SAMPLE CARD</text>
-     <text x="83" y="98" font-size="10" font-weight="bold" fill="#0b1d35">ABCDE1234F</text>
-     <path d="M83 109 H211" stroke="#d6b45c" stroke-width="3"/>
-     <text x="83" y="122" font-size="7" fill="#687789">ILLUSTRATIVE DESIGN</text>
-    </svg>
-   </div>
-   <div>
-    <div class="eyebrow">Additional Online Services</div>
-    <h2>PAN Card Online Services</h2>
-    <p>Get assistance with PAN-related application and documentation requirements.</p>
-   </div>
-   <a class="btn" href="https://wa.me/919966044469?text=I%20need%20assistance%20with%20PAN%20Card%20Services" target="_blank" rel="noopener">Enquire Now →</a>
-  </div>
- </div>
-</section>
-
-<section class="section" id="about">
- <div class="container about-grid">
-  <div class="about-visual">
-   <div class="eyebrow">Our Commitment</div>
-   <h3>Suresh Consultancy & Online Services</h3>
-   <p>Our objective is to make online service requirements easier to understand through clear communication, professional guidance and customer-focused assistance.</p>
-  </div>
-  <div class="about-copy">
-   <div class="eyebrow">About Our Business</div>
-   <h2>Clear Guidance. Professional Support.</h2>
-   <p>Suresh Consultancy & Online Services provides independent consultancy assistance for PF-related services and selected online documentation requirements.</p>
-   <p>We focus on understanding each customer's requirement, explaining the process and helping with the necessary documentation and application guidance.</p>
-   <ul class="check-list">
-    <li>Customer-focused assistance</li>
-    <li>Clear explanation of service requirements</li>
-    <li>Documentation guidance</li>
-    <li>Convenient WhatsApp communication</li>
-    <li>Support for customers across India</li>
-   </ul>
-  </div>
- </div>
-</section>
-
-<section class="section section-light" id="process">
- <div class="container">
-  <div class="section-heading">
-   <div class="eyebrow">Our Process</div>
-   <h2>How It Works</h2>
-   <p>A simple and clear process to understand your requirement and provide assistance.</p>
-  </div>
-  <div class="process-grid">
-   <div class="process-card">
-    <div class="process-number">01</div>
-    <h3>Contact Us</h3>
-    <p>Send your enquiry through WhatsApp or the website form.</p>
-   </div>
-   <div class="process-card">
-    <div class="process-number">02</div>
-    <h3>Requirement Review</h3>
-    <p>We understand your requirement and explain the process.</p>
-   </div>
-   <div class="process-card">
-    <div class="process-number">03</div>
-    <h3>Documentation</h3>
-    <p>Required documents and applicable service charges are explained.</p>
-   </div>
-   <div class="process-card">
-    <div class="process-number">04</div>
-    <h3>Assistance</h3>
-    <p>We provide consultancy assistance and application guidance.</p>
-   </div>
-  </div>
- </div>
-</section>
-
-<section class="cta">
- <div class="container">
-  <h2>Need Assistance With PF Services?</h2>
-  <p>Connect with us through WhatsApp for service-related enquiries.</p>
-  <a class="btn" href="https://wa.me/919966044469" target="_blank" rel="noopener">Start WhatsApp Enquiry →</a>
- </div>
-</section>
-
-<section class="section" id="faqs">
- <div class="container">
-  <div class="section-heading">
-   <div class="eyebrow">Customer Support</div>
-   <h2>Frequently Asked Questions</h2>
-   <p>Helpful information about our consultancy assistance.</p>
-  </div>
-  <div class="faq-list">
-   <details>
-    <summary>What services do you provide?</summary>
-    <p>We provide independent consultancy assistance for UAN activation, PF KYC, corrections, nominee updates, PF advance withdrawal, final settlement, transfer, pension, death claims, joint declaration and PAN-related services.</p>
-   </details>
-   <details>
-    <summary>Do you provide services across India?</summary>
-    <p>We provide online enquiry and consultancy assistance for customers across India, subject to the service requirements.</p>
-   </details>
-   <details>
-    <summary>Are you an official EPFO office?</summary>
-    <p>No. Suresh Consultancy & Online Services is an independent consultancy service and is not affiliated with EPFO or any government department.</p>
-   </details>
-   <details>
-    <summary>Can you guarantee PF claim approval?</summary>
-    <p>No. Claim approval and processing decisions are made by the relevant authority. We can provide guidance and documentation assistance but cannot guarantee approval or timelines.</p>
-   </details>
-   <details>
-    <summary>How can I know the service charges?</summary>
-    <p>Contact us through WhatsApp. After understanding your requirement and reviewing the case, applicable service charges will be explained before proceeding.</p>
-   </details>
-   <details>
-    <summary>What documents may be required?</summary>
-    <p>Requirements depend on the service. We will explain the relevant documents after understanding your case. Do not send passwords or OTPs.</p>
-   </details>
-  </div>
- </div>
-</section>
-
-<section class="section section-light" id="contact">
- <div class="container">
-  <div class="section-heading">
-   <div class="eyebrow">Get In Touch</div>
-   <h2>Let's Understand Your Requirement</h2>
-   <p>Submit your enquiry and continue the conversation through WhatsApp.</p>
-  </div>
-
-  <div class="contact-grid">
-   <div class="contact-info">
-    <h2>Get In Touch</h2>
-    <div class="contact-line">
-     <small>BUSINESS NAME</small>
-     <p>Suresh Consultancy & Online Services</p>
-    </div>
-    <div class="contact-line">
-     <small>WHATSAPP</small>
-     <p>+91 99660 44469</p>
-    </div>
-    <div class="contact-line">
-     <small>EMAIL</small>
-     <p>sureshconsult9@gmail.com</p>
-    </div>
-    <div class="contact-line">
-     <small>LOCATION</small>
-     <p>Kakinada, Andhra Pradesh, India</p>
-    </div>
-    <a class="btn" href="https://wa.me/919966044469" target="_blank" rel="noopener">WhatsApp Us →</a>
-   </div>
-
-   <form class="contact-form" id="enquiryForm">
-    <h2>Submit Your Enquiry</h2>
-    <div class="form-grid">
-     <div class="field">
-      <label for="fullName">Full Name *</label>
-      <input id="fullName" type="text" placeholder="Enter your name" required maxlength="80">
-     </div>
-     <div class="field">
-      <label for="mobile">Mobile Number *</label>
-      <input id="mobile" type="tel" placeholder="10-digit mobile number" required maxlength="10" pattern="[0-9]{10}">
-     </div>
-     <div class="field full">
-      <label for="location">Your Location *</label>
-      <input id="location" type="text" placeholder="Village / Town / District" required maxlength="100">
-     </div>
-     <div class="field full">
-      <label for="service">Select Service *</label>
-      <select id="service" required>
-       <option value="">Select your requirement</option>
-       <option>UAN Activation</option>
-       <option>PF KYC Update</option>
-       <option>PF Name Correction</option>
-       <option>Date of Birth Correction</option>
-       <option>Father / Husband Name Update</option>
-       <option>Nominee Update</option>
-       <option>PF Advance Withdrawal</option>
-       <option>PF Final Settlement</option>
-       <option>PF Transfer</option>
-       <option>Pension Services</option>
-       <option>PF Death Claim Assistance</option>
-       <option>Joint Declaration</option>
-       <option>PAN Card Services</option>
-       <option>Other Enquiry</option>
-      </select>
-     </div>
-     <div class="field full">
-      <label for="details">Additional Details</label>
-      <textarea id="details" placeholder="Briefly explain your requirement" maxlength="1000"></textarea>
-     </div>
-     <div class="field full">
-      <button type="submit" class="btn">Send Enquiry on WhatsApp →</button>
-     </div>
-    </div>
-    <p class="form-note">Your details will be used to prepare a WhatsApp enquiry. Do not enter your UAN password, OTP or other confidential login credentials.</p>
-   </form>
-  </div>
- </div>
-</section>
-
-</main>
-
-<footer>
- <div class="container">
-  <div class="footer-grid">
-   <div>
-    <h3>Suresh Consultancy & Online Services</h3>
-    <p>Professional independent consultancy assistance for PF-related services and selected online documentation requirements.</p>
-   </div>
-   <div>
-    <h4>Quick Links</h4>
-    <a href="#home">Home</a>
-    <a href="#services">Our Services</a>
-    <a href="#about">About Us</a>
-    <a href="#process">How It Works</a>
-    <a href="#faqs">FAQs</a>
-    <a href="#contact">Contact</a>
-   </div>
-   <div>
-    <h4>Contact Information</h4>
-    <p>Kakinada, Andhra Pradesh, India</p>
-    <a href="https://wa.me/919966044469" target="_blank" rel="noopener">+91 99660 44469</a>
-    <a href="mailto:sureshconsult9@gmail.com">sureshconsult9@gmail.com</a>
-    <a href="https://wa.me/919966044469" target="_blank" rel="noopener">WhatsApp Enquiry</a>
-   </div>
-  </div>
-  <div class="footer-bottom">
-   © 2026 Suresh Consultancy & Online Services. All Rights Reserved.
-   <p class="disclaimer">Independent consultancy service. Not affiliated with EPFO or any government department. Claim approval is subject to the relevant authority's decision.</p>
-  </div>
- </div>
-</footer>
-
-<a class="whatsapp-float" href="https://wa.me/919966044469" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
- <svg viewBox="0 0 32 32" aria-hidden="true">
-  <path d="M16 3C8.83 3 3 8.75 3 15.84c0 2.5.73 4.83 1.99 6.8L3.5 29l6.57-1.72a13.2 13.2 0 0 0 5.93 1.4c7.17 0 13-5.75 13-12.84S23.17 3 16 3zm0 23.48c-1.83 0-3.61-.49-5.16-1.41l-.37-.22-3.9 1.02 1.04-3.78-.24-.39a10.5 10.5 0 0 1-1.62-5.86C5.75 10.1 10.34 5.6 16 5.6s10.25 4.5 10.25 10.24S21.66 26.48 16 26.48zm5.62-7.67c-.31-.15-1.84-.9-2.13-1-.28-.1-.49-.15-.7.15-.2.3-.8 1-1 1.2-.18.2-.36.22-.67.07-.31-.15-1.3-.47-2.48-1.49-.92-.8-1.54-1.8-1.72-2.1-.18-.3-.02-.46.14-.61.14-.14.31-.36.46-.54.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.7-1.67-.96-2.29-.25-.6-.51-.52-.7-.53h-.6c-.2 0-.53.07-.81.38-.28.3-1.07 1.04-1.07 2.54s1.1 2.95 1.25 3.15c.15.2 2.16 3.25 5.23 4.55.73.31 1.3.5 1.74.64.73.23 1.4.2 1.93.12.59-.09 1.84-.75 2.1-1.47.26-.72.26-1.33.18-1.47-.08-.13-.28-.21-.59-.36z"/>
- </svg>
- WhatsApp
-</a>
-
-<script>
-const menuBtn = document.getElementById("menuBtn");
-const navLinks = document.getElementById("navLinks");
-
-menuBtn.addEventListener("click", () => {
- navLinks.classList.toggle("open");
- menuBtn.setAttribute(
-  "aria-expanded",
-  navLinks.classList.contains("open") ? "true" : "false"
- );
-});
-
-navLinks.querySelectorAll("a").forEach(link => {
- link.addEventListener("click", () => navLinks.classList.remove("open"));
-});
-
-document.getElementById("enquiryForm").addEventListener("submit", function(e) {
- e.preventDefault();
-
- const name = document.getElementById("fullName").value.trim();
- const mobile = document.getElementById("mobile").value.trim();
- const location = document.getElementById("location").value.trim();
- const service = document.getElementById("service").value;
- const details = document.getElementById("details").value.trim();
-
- if (!/^[0-9]{10}$/.test(mobile)) {
-  alert("Please enter a valid 10-digit mobile number.");
-  return;
- }
-
- const message =
-  "Hello Suresh Consultancy & Online Services,\n\n" +
-  "I would like to enquire about your services.\n\n" +
-  "Name: " + name + "\n" +
-  "Mobile: " + mobile + "\n" +
-  "Location: " + location + "\n" +
-  "Required Service: " + service + "\n" +
-  "Additional Details: " + (details || "Not provided") +
-  "\n\nPlease guide me regarding the requirements and service charges.";
-
- const url = "https://wa.me/919966044469?text=" + encodeURIComponent(message);
- window.open(url, "_blank", "noopener,noreferrer");
-});
-</script>
-
-</body>
-</html>

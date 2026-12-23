@@ -1,0 +1,1 @@
+Suresh Consultancy website package. Upload index.html and the complete assets folder to your website hosting. Only the cartoon image is used; no original/normal personal photo is included. Keep the assets folder name unchanged.
